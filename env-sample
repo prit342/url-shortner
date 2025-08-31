@@ -1,0 +1,16 @@
+# Database Configuration
+MYSQL_ROOT_PASSWORD=password
+MYSQL_DATABASE=url_shortener
+MYSQL_USER=url_shortener_user
+MYSQL_PASSWORD=url_shortener_pass
+DB_USER=url_shortener_user
+MYSQL_HOST=localhost
+API_KEY='sample_secure_api_key'  # API key for authenticating delete requests
+
+#
+DSN='url_shortener_user:url_shortener_pass@tcp(localhost:3306)/url_shortener?parseTime=true'
+# Port Configuration
+MYSQL_PORT=3306
+APP_PORT=12345
+
+BASE_URL=http://localhost:12345
